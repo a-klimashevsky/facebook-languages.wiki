@@ -1,6 +1,5 @@
 |Language|iso1|iso2|iso3|
 |---|---|---|---|
-|Abkhazian|ab|abk|abk|
 |Achinese||ace|ace|
 |Amundava|||adw|
 |Agariya|||agi|
